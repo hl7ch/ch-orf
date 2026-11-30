@@ -131,7 +131,7 @@ Description: "Person/organization who receives the document"
 
 Extension: ChOrfAntecedentEpisodeOfCare
 Id: ch-orf-antecedentepisodeofcare
-Title: "CH ORF Episode of Care"
+Title: "CH ORF Antecedent Episode of Care"
 Description: "Documentation of the antecedent episode  of care e.g hospitalisation in case of care transfer between instituitons e.g. hospitals, rehab. clinics, retirement homes etc."
 * ^context[0].type = #element
 * ^context[0].expression = "Composition"
