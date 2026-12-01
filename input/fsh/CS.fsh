@@ -1,6 +1,6 @@
 CodeSystem: ChOrfConsentStatus
 Id: ch-orf-cs-consentstatus
-Title: "Consent Status"
+Title: "Consent Status CodeSystem"
 Description: "Value Set for CH ORF Consent Status"
 * ^caseSensitive = true
 * ^experimental = false
@@ -10,7 +10,7 @@ Description: "Value Set for CH ORF Consent Status"
 
 CodeSystem: ChOrfCoverageIdentifierType
 Id: ch-orf-cs-coverageidentifiertype
-Title: "Coverage Identifier Type"
+Title: "Coverage Identifier Type CodeSystem"
 Description: "Code System for CH ORF Coverage Identifier Type"
 * ^caseSensitive = true
 * ^experimental = false

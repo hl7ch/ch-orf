@@ -2,7 +2,11 @@
 All significant changes to this FHIR implementation guide will be documented on this page.   
 
 ### v3.0.3 (unreleased)
-
+Updated dependencies; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
+* Update dependencies
+   * CH Core: 6.0.0 -> 7.0.0
+   * hl7.terminology.r4: 7.0.1 -> 7.4.0
+* Fixes for IG Publisher 3: unique titles for resources (CodeSystems, extension ch-orf-antecedentepisodeofcare, PractitionerRole examples), menu dropdown links, download link to ../package.tgz
 
 ### v3.0.2 - HL7 Switzerland STU 3 Technical Correction (2025-12-16)
 * Update dependency: CH Core 6.0.0-ballot -> 6.0.0 

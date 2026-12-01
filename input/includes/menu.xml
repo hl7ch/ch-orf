@@ -6,7 +6,7 @@
     <a href="index.html">Home</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Use Cases<b class="caret">
+    <a data-toggle="dropdown" href="menu.html" class="dropdown-toggle">Use Cases<b class="caret">
       </b>
     </a>
     <ul class="dropdown-menu">
@@ -22,7 +22,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Questionnaire<b class="caret">
+    <a data-toggle="dropdown" href="menu.html" class="dropdown-toggle">Questionnaire<b class="caret">
       </b>
     </a>
     <ul class="dropdown-menu">

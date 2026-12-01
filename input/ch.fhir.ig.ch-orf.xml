@@ -10,7 +10,7 @@
     </div>
   </text>
   <url value="http://fhir.ch/ig/ch-orf/ImplementationGuide/ch.fhir.ig.ch-orf"/>
-  <version value="3.0.3-ci-build"/>
+  <version value="3.0.3"/>
   <name value="CH_ORF"/>
   <title value="CH ORF (R4)"/>
   <status value="active"/>
@@ -38,7 +38,7 @@
   <dependsOn id="hl7terminology">
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r4"/>
-    <version value="7.0.1"/>
+    <version value="7.4.0"/>
   </dependsOn>
   <dependsOn id="chcore">
     <uri value="http://fhir.ch/ig/ch-core/ImplementationGuide/ch.fhir.ig.ch-core"/>
@@ -270,14 +270,14 @@
       <reference>
         <reference value="CodeSystem/ch-orf-cs-coverageidentifiertype"/>
       </reference>
-      <name value="Coverage Identifier Type"/>
+      <name value="Coverage Identifier Type CodeSystem"/>
       <exampleBoolean value="false"/>
     </resource>
         <resource>
       <reference>
         <reference value="CodeSystem/ch-orf-cs-consentstatus"/>
       </reference>
-      <name value="Consent Status"/>
+      <name value="Consent Status CodeSystem"/>
       <exampleBoolean value="false"/>
     </resource>
 
@@ -513,7 +513,7 @@
       <reference>
         <reference value="PractitionerRole/NotificationContactSabineMeier"/>
       </reference>
-      <name value="Notification Contact Sabine Meier"/>
+      <name value="Notification Contact Sabine Meier (PractitionerRole)"/>
       <description value="Example for PractitionerRole"/>
       <exampleBoolean value="true"/>
     </resource>
@@ -555,7 +555,7 @@
       <reference>
         <reference value="PractitionerRole/NotificationContactHansRoentgen"/>
       </reference>
-      <name value="Notification Contact Hans Röntgen"/>
+      <name value="Notification Contact Hans Röntgen (PractitionerRole)"/>
       <description value="Example for PractitionerRole"/>
       <exampleBoolean value="true"/>
     </resource>
