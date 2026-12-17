@@ -1,7 +1,7 @@
 
 All significant changes to this FHIR implementation guide will be documented on this page.   
 
-### v3.0.3 (unreleased)
+### v3.0.3 - HL7 Switzerland STU 3 Technical Correction (2026-12-17)
 Updated dependencies; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
 * Update dependencies
    * CH Core: 6.0.0 -> 7.0.0

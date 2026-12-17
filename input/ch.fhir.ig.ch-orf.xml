@@ -15,7 +15,7 @@
   <title value="CH ORF (R4)"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2025-12-16"/>
+  <date value="2026-12-17"/>
   <publisher value="HL7 Switzerland"/>
   <contact>
     <name value="HL7 Switzerland"/>
@@ -43,7 +43,7 @@
   <dependsOn id="chcore">
     <uri value="http://fhir.ch/ig/ch-core/ImplementationGuide/ch.fhir.ig.ch-core"/>
     <packageId value="ch.fhir.ig.ch-core"/>
-    <version value="current"/>
+    <version value="7.0.0"/>
   </dependsOn>
   <dependsOn id="sdc">
     <uri value="http://hl7.org/fhir/uv/sdc/ImplementationGuide/hl7.fhir.uv.sdc"/>
@@ -877,8 +877,7 @@
     <!-- parameters -->
     <parameter>
       <code value="releaselabel"/>
-      <!--<value value="trial-use"/>-->
-      <value value="ci-build"/>
+      <value value="trial-use"/>
     </parameter>
     <parameter>
       <code value="copyrightyear"/>
