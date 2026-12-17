@@ -2,7 +2,6 @@
   "package-id" : "ch.fhir.ig.ch-orf",
   "version" : "3.0.3",
   "path" : "http://fhir.ch/ig/ch-orf/3.0.3",
-  "ci-build" : "https://build.fhir.org/ig/hl7ch/ch-orf",
   "mode" : "technical-correction",
   "status" : "trial-use",
   "sequence" : "STU 3",
