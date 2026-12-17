@@ -150,7 +150,7 @@ group UrgentNotificationContactForRequestPractitionerItems(source src, target pr
    src.item as item where (linkId.value = 'order.notificationContactDocument.practitioner.familyName' and answer.exists()) -> practitioner.name as name share practitionerName, name.family = (%item.answer.value);
    src.item as item where (linkId.value = 'order.notificationContactDocument.practitioner.givenName' and answer.exists()) -> practitioner.name as name share practitionerName, name.given = (%item.answer.value);
    src.item as item where (linkId.value = 'order.notificationContactDocument.practitioner.title' and answer.exists()) -> practitioner.name as name share practitionerName, 
-                                                                        name.prefix = (%item.answer.value) as prefix,
+                                                                        name.prefix = create('string') as prefix, prefix.value = (%item.answer.value),
                                                                         prefix.extension as ext, ext.url = 'http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier',
                                                                         ext.value = create('code') as value, value.value='AC' "senderAuthorPractitionerTitle"; 
      src.item as item where (linkId.value = 'order.notificationContactDocument.practitioner.phone' and answer.exists()) -> practitioner.telecom as value, 
@@ -175,7 +175,7 @@ group UrgentNotificationContactForResponsePractitionerItems(source src, target p
    src.item as item where (linkId.value = 'order.notificationContactDocumentResponse.practitioner.familyName' and answer.exists()) -> practitioner.name as name share practitionerName, name.family = (%item.answer.value);
    src.item as item where (linkId.value = 'order.notificationContactDocumentResponse.practitioner.givenName' and answer.exists()) -> practitioner.name as name share practitionerName, name.given = (%item.answer.value);
    src.item as item where (linkId.value = 'order.notificationContactDocumentResponse.practitioner.title' and answer.exists()) -> practitioner.name as name share practitionerName, 
-                                                                        name.prefix = (%item.answer.value) as prefix,
+                                                                        name.prefix = create('string') as prefix, prefix.value = (%item.answer.value),
                                                                         prefix.extension as ext, ext.url = 'http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier',
                                                                         ext.value = create('code') as value, value.value='AC' "senderAuthorPractitionerTitle"; 
      src.item as item where (linkId.value = 'order.notificationContactDocumentResponse.practitioner.phone' and answer.exists()) -> practitioner.telecom as value, 
@@ -201,7 +201,7 @@ group ReceiverPractitionerItems(source src, target practitioner : Practitioner) 
    src.item as item where (linkId.value = 'receiver.practitioner.familyName' and answer.exists()) -> practitioner.name as name share practitionerName, name.family = (%item.answer.value);
    src.item as item where (linkId.value = 'receiver.practitioner.givenName' and answer.exists()) -> practitioner.name as name share practitionerName, name.given = (%item.answer.value);
    src.item as item where (linkId.value = 'receiver.practitioner.title' and answer.exists()) -> practitioner.name as name share practitionerName, 
-                                                                        name.prefix = (%item.answer.value) as prefix,
+                                                                        name.prefix = create('string') as prefix, prefix.value = (%item.answer.value),
                                                                         prefix.extension as ext, ext.url = 'http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier',
                                                                         ext.value = create('code') as value, value.value='AC' "receiverPractitionerTitle"; 
    src.item as item where (linkId.value = 'receiver.practitioner.gln' and answer.exists()) -> practitioner.identifier as value, 
@@ -357,7 +357,7 @@ group InitiatorPractitionerItems(source src, target practitioner : Practitioner)
    src.item as item where (linkId.value = 'initiator.practitionerRole.practitioner.familyName' and answer.exists()) -> practitioner.name as name share practitionerName, name.family = (%item.answer.value);
    src.item as item where (linkId.value = 'initiator.practitionerRole.practitioner.givenName' and answer.exists()) -> practitioner.name as name share practitionerName, name.given = (%item.answer.value);
    src.item as item where (linkId.value = 'initiator.practitionerRole.practitioner.title' and answer.exists()) -> practitioner.name as name share practitionerName, 
-                                                                        name.prefix = (%item.answer.value) as prefix,
+                                                                        name.prefix = create('string') as prefix, prefix.value = (%item.answer.value),
                                                                         prefix.extension as ext, ext.url = 'http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier',
                                                                         ext.value = create('code') as value, value.value='AC' "InitiatorractitionerRolePractitionerTitle"; 
    src.item as item where (linkId.value = 'initiator.practitionerRole.practitioner.phone' and answer.exists()) -> practitioner.telecom as value, 
@@ -417,7 +417,7 @@ group FamilyDoctorPractitionerItems(source src, target practitioner : Practition
                                                                                    value.system = 'urn:oid:2.16.756.5.30.1.123.100.2.1.1',
                                                                                    value.value=(%item.answer.value) "familydoctorPractitionerZsr"; 
    src.item as item where (linkId.value = 'familydoctor.practitioner.title' and answer.exists()) -> practitioner.name as name share practitionerName, 
-                                                                        name.prefix = (%item.answer.value) as prefix,
+                                                                        name.prefix = create('string') as prefix, prefix.value = (%item.answer.value),
                                                                         prefix.extension as ext, ext.url = 'http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier',
                                                                         ext.value = create('code') as value, value.value='AC' "familydoctorPractitionerTitle"; 
    src.item as item where (linkId.value = 'familydoctor.practitioner.phone' and answer.exists()) -> practitioner.telecom as value, 
@@ -739,7 +739,7 @@ group SenderAuthorPractitionerItems(source src, target practitioner: Practitione
    src.item as item where (linkId.value = 'sender.author.practitioner.familyName' and answer.exists()) -> practitioner.name as name share practitionerName, name.family = (%item.answer.value);
    src.item as item where (linkId.value = 'sender.author.practitioner.givenName' and answer.exists()) -> practitioner.name as name share practitionerName, name.given = (%item.answer.value);
    src.item as item where (linkId.value = 'sender.author.practitioner.title' and answer.exists()) -> practitioner.name as name share practitionerName, 
-                                                                        name.prefix = (%item.answer.value) as prefix,
+                                                                        name.prefix = create('string') as prefix, prefix.value = (%item.answer.value),
                                                                         prefix.extension as ext, ext.url = 'http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier',
                                                                         ext.value = create('code') as value, value.value='AC' "senderAuthorPractitionerTitle"; 
    src.item as item where (linkId.value = 'sender.author.practitioner.gln' and answer.exists()) -> practitioner.identifier as value, 
@@ -858,7 +858,7 @@ group ReceiverCopyPractitionerItems(source src, target practitioner : Practition
    src.item as item where (linkId.value = 'receiverCopy.practitionerRole.practitioner.familyName' and answer.exists()) -> practitioner.name as name share practitionerName, name.family = (%item.answer.value);
    src.item as item where (linkId.value = 'receiverCopy.practitionerRole.practitioner.givenName' and answer.exists()) -> practitioner.name as name share practitionerName, name.given = (%item.answer.value);
    src.item as item where (linkId.value = 'receiverCopy.practitionerRole.practitioner.title' and answer.exists()) -> practitioner.name as name share practitionerName, 
-                                                                        name.prefix = (%item.answer.value) as prefix,
+                                                                        name.prefix = create('string') as prefix, prefix.value = (%item.answer.value),
                                                                         prefix.extension as ext, ext.url = 'http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier',
                                                                         ext.value = create('code') as value, value.value='AC' "receiverCopyPractitionerRolePractitionerTitle"; 
    src.item as item where (linkId.value = 'receiverCopy.practitionerRole.practitioner.phone' and answer.exists()) -> practitioner.telecom as value, 

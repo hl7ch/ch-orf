@@ -93,6 +93,7 @@ This resource is used to share relevant information required to support an CH OR
 * intent MS
 * priority MS
 * priority ^short = "Order priority"
+* authoredOn ^short = "Date and time of the order"
 * subject MS
 * subject only Reference(ChCorePatient)
 * subject ^short = "Patient"

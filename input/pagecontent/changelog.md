@@ -8,6 +8,7 @@ Updated dependencies; applied corresponding IG updates and technical fixes requi
    * CH Term: 3.5.x (new direct dependency)
    * hl7.terminology.r4: 7.0.1 -> 7.5.0
 * Fixes for IG Publisher 3: unique titles for resources (CodeSystems, extension ch-orf-antecedentepisodeofcare, PractitionerRole examples), menu dropdown links, download link to ../package.tgz
+* Fixes for QA errors: StructureMap OrfQrToBundle (explicit type for the name prefix, same result), short description for ServiceRequest.authoredOn in the CH ORF ServiceRequest profile (the links from the Questionnaires resolve)
 
 ### v3.0.2 - HL7 Switzerland STU 3 Technical Correction (2025-12-16)
 * Update dependency: CH Core 6.0.0-ballot -> 6.0.0 
