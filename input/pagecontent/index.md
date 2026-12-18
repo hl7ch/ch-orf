@@ -8,11 +8,7 @@ All IG derived from CH ORF use FHIR defined resources – Composition, Questionn
 
 CH ORF and its derivatives are derived from the implementation guides [HL7 Structured Data Capture](https://hl7.org/fhir/uv/sdc/) and [CH Core](https://fhir.ch/ig/ch-core/index.html).
 
-<div markdown="1" class="stu-note">
-
 [Changelog](changelog.html) with significant changes, open and closed issues.
-
-</div>
 
 **Download:** 
 You can download this implementation guide in [npm format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](../package.tgz).
